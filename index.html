@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Book Addicts</title>
+  <!-- EXTERNAL CSS: the link tag connects this page to style.css (same file on all pages) -->
+  <link rel="stylesheet" href="style.css">
+  <!-- INTERNAL CSS: a small style block inside the head. It works on THIS page only. -->
+  <style>
+    .welcome-box{ 
+      background-color: #ffffcc; border: 1px solid #999999; padding: 8px; 
+    }
+  </style>
+</head>
+<body>
+
+<!-- DIV #wrapper (ID selector): outer box that holds the whole page and centres it -->
+<div id="wrapper">
+
+  <!-- DIV .header: top part of the page with the bookstore name -->
+  <div class="header">
+    <h1>Book Addicts</h1>
+    <p>Read more, learn more</p>
+  </div>
+
+  <!-- DIV .nav: navigation bar. Each <a> is a hyperlink to a page in the same folder -->
+  <div class="nav">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="books.html">Book Catalogue</a>
+    <a class="nav-link" href="registration.html">Login and Registration</a>
+  </div>
+
+  <!-- DIV .container: uses Flexbox to place .main and .sidebar next to each other -->
+  <div class="container">
+
+    <!-- DIV .main: main content area (different on each page) -->
+    <div class="main">
+      <!-- Welcome heading and short introduction -->
+      <h2><u>Book Addicts</u></h2>
+      
+      <h2>Book Categories</h2>
+      <!-- Unordered list: ul is the list, each li is one item (bullets) -->
+      <ul>
+        <li>Fiction</li>
+        <li>Science</li>
+        <li>Technology</li>
+        <li>History</li>
+        <li>Education</li>
+      </ul>
+
+      <h2>How to Order Books</h2>
+      <!-- Ordered list: ol gives numbered steps -->
+      <ol>
+        <li>Open the <a href="books.html">Book Catalogue</a> page and choose a book.</li>
+        <li>Go to the <a href="registration.html">Login and Registration</a> page.</li>
+        <li>Fill in the order form with your name, address and payment preference.</li>
+        <li>Click the Submit button (this is only a demonstration).</li>
+      </ol>
+
+      <h2>Featured Books</h2>
+      <!-- Image path "images/book1.jpg" = file book1.jpg inside the images folder. alt text describes the picture. -->
+      <div class="book">
+        <img src="images/thelostgarden.jpeg" alt="Cover of the book The Lost Garden">
+        <div class="book-info">
+          <h3>The Lost Garden</h3>
+          <p>Category: Fiction</p>
+          <p>Author: Sara Ahmed</p>
+          <p>Price: PKR 850</p>
+          <p>A short story about a girl who finds a hidden garden behind her school.</p>
+        </div>
+      </div>
+      <div class="book">
+        <img src="images/starsandplanets.jpeg" alt="Cover of the book Stars and Planets">
+        <div class="book-info">
+          <h3>Stars and Planets</h3>
+          <p>Category: Science</p>
+          <p>Author: Omar Siddiqui</p>
+          <p>Price: PKR 1,200</p>
+          <p>A simple guide to the solar system, stars and space.</p>
+        </div>
+      </div>
+      <div class="book">
+        <img src="images/learninghtmlandcss.jpeg" alt="Cover of the book Learning HTML and CSS">
+        <div class="book-info">
+          <h3>Learning HTML and CSS</h3>
+          <p>Category: Technology</p>
+          <p>Author: Bilal Raza</p>
+          <p>Price: PKR 1,500</p>
+          <p>Easy steps to build your first web pages.</p>
+        </div>
+      </div>
+
+      <h2>Useful Website</h2>
+      <!-- External hyperlink: the href is a full web address (starts with https://) -->
+      <p>Read free books online: <a href="https://www.gutenberg.org">Project Gutenberg - free online books</a></p>
+    </div>
+    <!-- end of .main -->
+
+    <!-- DIV .sidebar: side column with bookstore details (same on all pages) -->
+    <div class="sidebar">
+      <h2>Bookstore Details</h2>
+      <p>Email: info@bookaddicts.example</p>
+      <p>Phone: 0300-0000000</p>
+      <p>Address: abc road,Karachi, Pakistan</p>
+      <p>Open: Monday to Saturday, 9 AM to 5 PM</p>
+    </div>
+    <!-- end of .sidebar -->
+
+  </div>
+  <!-- end of .container -->
+
+  <!-- DIV .footer: bottom part of the page -->
+  <div class="footer">
+    <p>&copy; 2026 Book Addicts - Applications of ICT Lab (CS-1001L) Mid-Semester Project</p>
+  </div>
+
+</div>
+<!-- end of #wrapper -->
+
+</body>
+</html>

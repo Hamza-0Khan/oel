@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration - Book Addicts</title>
+  <!-- EXTERNAL CSS: the link tag connects this page to style.css (same file on all pages) -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- DIV #wrapper (ID selector): outer box that holds the whole page and centres it -->
+<div id="wrapper">
+
+  <!-- DIV .header: top part of the page with the bookstore name -->
+  <div class="header">
+    <h1>Book Addicts</h1>
+    <p>Read more, learn more</p>
+  </div>
+
+  <!-- DIV .nav: navigation bar. Each <a> is a hyperlink to a page in the same folder -->
+  <div class="nav">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="books.html">Book Catalogue</a>
+    <a class="nav-link" href="registration.html">Login and Registration</a>
+  </div>
+
+  <!-- DIV .container: uses Flexbox to place .main and .sidebar next to each other -->
+  <div class="container">
+
+    <!-- DIV .main: main content area (different on each page) -->
+    <div class="main">
+      <h2>Registration and Book Order</h2>
+      
+      <!-- form tag: groups the controls. action="#" means nothing is really sent anywhere -->
+      <form action="#" method="post">
+
+        <!-- fieldset groups related controls and legend gives the group a title -->
+        <fieldset>
+          <legend>Your Details</legend>
+          <!-- label for="fullname" is linked to the input with id="fullname".
+               required = the field cannot be left empty; placeholder = hint text inside the box -->
+          <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" class="text-box" placeholder="e.g. Ali Khan" required>
+          </p>
+          <!-- type="email" checks that the text looks like an email address -->
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" class="text-box" placeholder="e.g. ali@example.com" required>
+          </p>
+          <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="text" id="phone" name="phone" class="text-box" placeholder="e.g. 03001234567" required>
+          </p>
+          <p>
+            <label for="address">Address:</label><br>
+            <input type="text" id="address" name="address" class="text-box" placeholder="House number, street, city" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Book Selection</legend>
+          <!-- select = dropdown list, each option is one choice -->
+          <p>
+            <label for="book">Choose a book:</label><br>
+            <select id="book" name="book" class="text-box" required>
+              <option value="">-- Select a book --</option>
+              <option value="lost-garden">The Lost Garden - PKR 850</option>
+              <option value="stars-planets">Stars and Planets - PKR 1,200</option>
+              <option value="html-css">Learning HTML and CSS - PKR 1,500</option>
+              <option value="subcontinent">History of the Subcontinent - PKR 1,100</option>
+              <option value="study-skills">Study Skills for Students - PKR 700</option>
+              <option value="computer-skills">Basic Computer Skills - PKR 950</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment Preference</legend>
+          <!-- Radio buttons with the SAME name: only one can be selected -->
+          <input type="radio" id="cod" name="payment" value="cod" required>
+          <label for="cod">Cash on Delivery</label><br>
+          <input type="radio" id="bank" name="payment" value="bank" required>
+          <label for="bank">Bank Transfer</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Categories I Like</legend>
+          <!-- Checkboxes: more than one can be selected -->
+          <input type="checkbox" id="cat-fiction" name="categories" value="fiction">
+          <label for="cat-fiction">Fiction</label><br>
+          <input type="checkbox" id="cat-science" name="categories" value="science">
+          <label for="cat-science">Science</label><br>
+          <input type="checkbox" id="cat-tech" name="categories" value="technology">
+          <label for="cat-tech">Technology</label><br>
+          <input type="checkbox" id="cat-history" name="categories" value="history">
+          <label for="cat-history">History</label><br>
+          <input type="checkbox" id="cat-education" name="categories" value="education">
+          <label for="cat-education">Education</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Additional Instructions</legend>
+          <!-- textarea = a big box for several lines of text -->
+          <label for="instructions">Anything else we should know?</label><br>
+          <textarea id="instructions" name="instructions" rows="4" cols="40" placeholder="Write your instructions here"></textarea>
+        </fieldset>
+
+        <!-- Submit sends the form (here it does nothing real); Reset clears all fields -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </form>
+    </div>
+    <!-- end of .main -->
+
+    <!-- DIV .sidebar: side column with bookstore details (same on all pages) -->
+    <div class="sidebar">
+      <h2>Bookstore Details</h2>
+      <p>Email: info@bookaddicts.example</p>
+      <p>Phone: 0300-0000000</p>
+      <p>Address: abc road,Karachi, Pakistan</p>
+      <p>Open: Monday to Saturday, 9 AM to 5 PM</p>
+    </div>
+    <!-- end of .sidebar -->
+
+  </div>
+  <!-- end of .container -->
+
+  <!-- DIV .footer: bottom part of the page -->
+  <div class="footer">
+    <p>&copy; 2026 Book Addicts - Applications of ICT Lab (CS-1001L) Mid-Semester Project</p>
+  </div>
+
+</div>
+<!-- end of #wrapper -->
+
+</body>
+</html>
